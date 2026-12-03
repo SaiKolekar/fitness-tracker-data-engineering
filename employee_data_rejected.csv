@@ -1,0 +1,23 @@
+Employee ID,Name,Basic Salary,Bonus,Date of Birth,rejection_reason
+1007,Rohan Patil,,13000,2000-03-23,Invalid Basic Salary or Bonus
+1009,Arjun Mehta,65000,,1977-07-04,Invalid Basic Salary or Bonus
+1013,Sahil Singh,thirty thousand,10000,1981-12-03,Invalid Basic Salary or Bonus
+1018,Sneha Desai,-5000,10500,1995-03-18,Invalid Basic Salary or Bonus
+1022,Priya Kulkarni,,4000,2004-10-29,Invalid Basic Salary or Bonus
+1024,,80000,3000,1983-03-08,Missing Name
+1027,Rohan Patil,85000,five hundred,1999-01-28,Invalid Basic Salary or Bonus
+,Vikram Joshi,23000,11500,1998-02-22,Missing Employee ID
+1034,Pooja Kumar,55000,-1000,1999-03-17,Invalid Basic Salary or Bonus
+1041,Aarav Joshi,30000,,1992-03-05,Invalid Basic Salary or Bonus
+1048,Kavya Desai,,1000,1977-12-21,Invalid Basic Salary or Bonus
+1010,Meera Shah,64000,2000,1991-04-09,Duplicate Employee ID
+1055,Karan Rao,thirty thousand,11500,1995-11-04,Invalid Basic Salary or Bonus
+1060,,34000,1500,1995-09-27,Missing Name
+1063,Rahul Singh,-5000,15000,1976-03-13,Invalid Basic Salary or Bonus
+1070,Meera Shah,45000,five hundred,1994-02-22,Invalid Basic Salary or Bonus
+1079,Manav Mehta,,3500,1989-09-23,Invalid Basic Salary or Bonus
+1081,Aarav Joshi,23000,-1000,2001-09-10,Invalid Basic Salary or Bonus
+,Isha Nair,84000,5000,2003-01-03,Missing Employee ID
+1088,Kavya Desai,thirty thousand,13000,1979-11-09,Invalid Basic Salary or Bonus
+1025,Meera Shah,76000,9500,1975-02-03,Duplicate Employee ID
+1092,Ananya Kulkarni,40000,,1979-01-10,Invalid Basic Salary or Bonus
