@@ -1,0 +1,12 @@
+
+# Generated processing outputs
+employee_data_1000_processed.csv
+employee_data_1000_rejected.csv
+employee_data_1000_skipped.csv
+
+# Runtime processing state
+processed_ids.csv
+
+# Python cache
+__pycache__/
+*.pyc
